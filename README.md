@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0290-word-pattern) |
 ## Math
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0292-nim-game) |
 ## String
 |  |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 ## Database
 |  |
 | ------- |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
 |  |
@@ -289,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
 | ------- |
@@ -322,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0190-reverse-bits) |
+| [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 ## Linked List
 |  |
 | ------- |
