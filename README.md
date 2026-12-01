@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0152-maximum-product-subarray) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0044-wildcard-matching) |
 | [0134-gas-station](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
 ## Newton's Method
 |  |
