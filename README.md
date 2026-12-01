@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0881-boats-to-save-people) |
 ## Database
 |  |
 | ------- |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0881-boats-to-save-people) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0881-boats-to-save-people) |
 ## Newton's Method
 |  |
 | ------- |
@@ -300,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0881-boats-to-save-people) |
 ## Quicksort
 |  |
 | ------- |
@@ -430,4 +434,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
