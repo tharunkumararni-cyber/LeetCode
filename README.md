@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
 ## Database
 |  |
 | ------- |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0044-wildcard-matching) |
 | [0134-gas-station](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0134-gas-station) |
+| [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
 ## Newton's Method
 |  |
 | ------- |
@@ -294,10 +297,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0056-merge-intervals) |
+| [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
 ## Matrix
 |  |
 | ------- |
