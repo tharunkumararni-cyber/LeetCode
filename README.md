@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1683-invalid-tweets) |
 | [1693-daily-leads-and-partners](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1729-find-followers-count) |
+| [1757-recyclable-and-low-fat-products](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 | [1907-count-salary-categories](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1907-count-salary-categories) |
 ## Binary Search
 |  |
