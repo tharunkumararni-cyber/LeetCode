@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0169-majority-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0881-boats-to-save-people) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0209-minimum-size-subarray-sum](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
@@ -437,8 +439,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 ## Timsort
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0881-boats-to-save-people) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
