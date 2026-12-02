@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0292-nim-game) |
 | [0492-construct-the-rectangle](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0492-construct-the-rectangle) |
+| [1201-ugly-number-iii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1201-ugly-number-iii) |
 ## String
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0278-first-bad-version) |
+| [1201-ugly-number-iii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -463,4 +465,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0264-ugly-number-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
