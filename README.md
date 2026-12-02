@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0290-word-pattern) |
+| [1202-smallest-string-with-swaps](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Math
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0290-word-pattern](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0290-word-pattern) |
+| [1202-smallest-string-with-swaps](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Array
 |  |
 | ------- |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0881-boats-to-save-people) |
+| [1202-smallest-string-with-swaps](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Database
 |  |
 | ------- |
@@ -257,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+| [1202-smallest-string-with-swaps](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -290,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0112-path-sum) |
 | [0127-word-ladder](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0130-surrounded-regions) |
+| [1202-smallest-string-with-swaps](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Stack
 |  |
 | ------- |
@@ -311,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0881-boats-to-save-people) |
+| [1202-smallest-string-with-swaps](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Quicksort
 |  |
 | ------- |
@@ -405,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/0130-surrounded-regions) |
+| [1202-smallest-string-with-swaps](https://github.com/tharunkumararni-cyber/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
